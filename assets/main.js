@@ -32,3 +32,16 @@ const renderColumns = (id, rows) => document.getElementById(id).innerHTML = rows
 renderColumns("column-list", COLUMNS);
 renderColumns("column-list-journalist", COLUMNS_JOURNALIST);
 renderColumns("column-list-sisain", COLUMNS_SISAIN);
+
+document.getElementById("n-mediatoday").textContent = COLUMNS.length;
+document.getElementById("n-sisain").textContent = COLUMNS_SISAIN.length;
+document.getElementById("n-journalist").textContent = COLUMNS_JOURNALIST.length;
+const tabs = document.getElementById("column-tabs");
+tabs.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  tabs.querySelectorAll("button").forEach(x => {
+    const on = x === b;
+    x.setAttribute("aria-selected", on); x.setAttribute("aria-pressed", on);
+    document.getElementById(x.dataset.tab).hidden = !on;
+  });
+});

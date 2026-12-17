@@ -73,3 +73,6 @@ h3{font-size:16px;margin:0 0 6px}
 .col-sub{margin-top:40px}
 .courses span{white-space:nowrap}
 .courses span:not(:last-child)::after{content:" · ";white-space:normal}
+.tabs{gap:24px;margin-bottom:8px}
+.tabs button{font-size:15px}
+.series{color:var(--muted);font-size:13px;margin:0 0 4px}

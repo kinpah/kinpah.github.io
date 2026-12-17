@@ -94,12 +94,23 @@
   <!-- 기명 칼럼 -->
   <section id="columns" class="wrap section">
     <h2>기명 칼럼</h2>
-    <h3 class="sub">미디어오늘 · AI와 저널리즘</h3>
-    <ul class="pubs cols" id="column-list"></ul>
-    <h3 class="sub col-sub">시사IN · 미디어 리터러시</h3>
-    <ul class="pubs cols" id="column-list-sisain"></ul>
-    <h3 class="sub col-sub">기자협회보 · 언론 다시보기</h3>
-    <ul class="pubs cols" id="column-list-journalist"></ul>
+    <div class="filters tabs" role="tablist" id="column-tabs">
+      <button role="tab" aria-selected="true" aria-pressed="true" aria-controls="tab-mediatoday" data-tab="tab-mediatoday">미디어오늘</button>
+      <button role="tab" aria-selected="false" aria-pressed="false" aria-controls="tab-sisain" data-tab="tab-sisain">시사IN</button>
+      <button role="tab" aria-selected="false" aria-pressed="false" aria-controls="tab-journalist" data-tab="tab-journalist">기자협회보</button>
+    </div>
+    <div class="tab-panel" id="tab-mediatoday" role="tabpanel">
+      <p class="series">AI와 저널리즘 · <span id="n-mediatoday"></span>편</p>
+      <ul class="pubs cols" id="column-list"></ul>
+    </div>
+    <div class="tab-panel" id="tab-sisain" role="tabpanel" hidden>
+      <p class="series">미디어 리터러시 · <span id="n-sisain"></span>편</p>
+      <ul class="pubs cols" id="column-list-sisain"></ul>
+    </div>
+    <div class="tab-panel" id="tab-journalist" role="tabpanel" hidden>
+      <p class="series">언론 다시보기 · <span id="n-journalist"></span>편</p>
+      <ul class="pubs cols" id="column-list-journalist"></ul>
+    </div>
   </section>
 
   <!-- 5. 논문 -->
